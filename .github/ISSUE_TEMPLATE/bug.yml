@@ -1,0 +1,28 @@
+name: Connection or setup problem
+description: Report a reproducible problem with sanitized details.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include company names, private hosts, usernames, logs with secrets,
+        full network settings, or screenshots of your account. For security issues, see SECURITY.md.
+  - type: input
+    id: environment
+    attributes:
+      label: Windows, WSL, Linux, Node and relay versions
+      placeholder: "Windows 11, WSL 2 mirrored, Ubuntu, Node 24, v1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Actual behavior and redacted Check output
+    validations:
+      required: true

@@ -1,0 +1,14 @@
+{
+  "name": "codex-wsl-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Loopback-only TLS relay for Codex in mirrored WSL 2",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:hosts": "python3 -m unittest discover -s tests -p \"test_*.py\""
+  }
+}
